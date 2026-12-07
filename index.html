@@ -1,0 +1,248 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f6ee">
+
+    <title>Bloom — A little corner of the internet</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="wrap">
+
+    <nav>
+        <div class="brand">
+            <span class="brandmark">✿</span>
+            bloom
+        </div>
+
+        <div class="navlinks">
+            <a href="#garden">The garden</a>
+            <a href="#plant">Plant a flower</a>
+            <button class="nav-cta" onclick="scrollToPlant()">
+                Grow something ✿
+            </button>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+
+        <div class="hero-content">
+            <div class="eyebrow">A little corner of the internet</div>
+
+            <h1>
+                Good things<br>
+                grow <em>together.</em>
+            </h1>
+
+            <p>
+                A tiny digital garden, made by all of us.
+                Plant a flower, leave a little kindness,
+                and watch this place bloom one visitor at a time.
+            </p>
+
+            <div class="hero-actions">
+                <button class="primary" onclick="scrollToPlant()">
+                    Plant your flower ↗
+                </button>
+
+                <button class="secondary" onclick="scrollToGarden()">
+                    Wander around ↓
+                </button>
+            </div>
+
+            <div class="stats">
+                <div class="stat">
+                    <strong id="heroCount">0</strong>
+                    <span>little blooms</span>
+                </div>
+
+                <div class="stat">
+                    <strong>∞</strong>
+                    <span>room to grow</span>
+                </div>
+
+                <div class="stat">
+                    <strong>♡</strong>
+                    <span>made with kindness</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="sun"></div>
+
+            <div class="garden-card">
+                <span class="tiny t1">✦</span>
+                <span class="tiny t2">✧</span>
+                <span class="tiny t3">✿</span>
+
+                <span class="flower f1">🌼</span>
+                <span class="flower f2">🌷</span>
+                <span class="flower f3">🌸</span>
+                <span class="flower f4">🌻</span>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- COMMUNITY GARDEN -->
+    <section id="garden">
+
+        <div class="section-head">
+            <div class="eyebrow">Growing together</div>
+
+            <h2>Look what we've grown.</h2>
+
+            <p>
+                Every flower is a tiny reminder
+                that kindness belongs everywhere.
+            </p>
+        </div>
+
+        <div class="garden-panel">
+
+            <div class="garden-top">
+                <h3>The community garden</h3>
+                <span>✿ open to everyone</span>
+            </div>
+
+            <div class="garden-grid" id="gardenGrid">
+
+                <div class="empty-note" id="emptyNote">
+                    Your garden is waiting for its first bloom…
+                </div>
+
+            </div>
+
+            <div class="garden-footer">
+                <span>
+                    🌱 <strong id="gardenCount">0 flowers</strong> planted here
+                </span>
+
+                <span>Made with a little love</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PLANT FLOWER -->
+    <section class="plant-section" id="plant">
+
+        <div class="plant-copy">
+
+            <div class="eyebrow">Leave a little something</div>
+
+            <h2>
+                Plant a flower.<br>
+                <em>Share a feeling.</em>
+            </h2>
+
+            <p>
+                Choose a bloom and give it a name.
+                Add a tiny wish, a kind thought,
+                or a message for whoever finds it.
+                Your flower will join this garden.
+            </p>
+
+            <p class="quote">
+                "Even the smallest things can make a place beautiful."
+            </p>
+
+        </div>
+
+        <form class="plant-form" id="plantForm">
+
+            <label class="field-label">PICK YOUR FLOWER</label>
+
+            <div class="flower-picker">
+
+                <button type="button" class="flower-choice selected" data-flower="🌷">🌷</button>
+
+                <button type="button" class="flower-choice" data-flower="🌼">🌼</button>
+
+                <button type="button" class="flower-choice" data-flower="🌸">🌸</button>
+
+                <button type="button" class="flower-choice" data-flower="🌻">🌻</button>
+
+                <button type="button" class="flower-choice" data-flower="🌺">🌺</button>
+
+                <button type="button" class="flower-choice" data-flower="🪻">🪻</button>
+
+                <button type="button" class="flower-choice" data-flower="🍀">🍀</button>
+
+            </div>
+
+            <label class="field-label" for="flowerName">
+                GIVE YOUR FLOWER A NAME
+            </label>
+
+            <input
+                type="text"
+                id="flowerName"
+                maxlength="18"
+                placeholder="e.g. little sunshine"
+                required
+            >
+
+            <label class="field-label" for="flowerWish">
+                LEAVE A LITTLE WISH
+                <span>(optional)</span>
+            </label>
+
+            <textarea
+                id="flowerWish"
+                maxlength="100"
+                placeholder="May someone have a lovely day..."
+            ></textarea>
+
+            <button class="primary submit-btn" type="submit">
+                Add to the garden ✿
+            </button>
+
+            <p class="privacy-note">
+                No account needed. Your garden is saved in this browser.
+            </p>
+
+        </form>
+
+    </section>
+
+    <!-- SHARE -->
+    <div class="note-strip">
+
+        <div>
+            <h3>Know someone who'd love this?</h3>
+            <p>Send them a little patch of the internet to call their own.</p>
+        </div>
+
+        <button class="secondary" id="shareBtn">
+            Share Bloom ↗
+        </button>
+
+    </div>
+
+</div>
+
+<footer>
+    <span>✿ bloom — a little corner of the internet</span>
+    <span>Grow gently. Be kind. Stay a while.</span>
+</footer>
+
+<div class="toast" id="toast">
+    Your flower has found a home 🌷
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
